@@ -1,0 +1,2902 @@
+
+<!DOCTYPE html>
+<html dir="rtl" lang="ar-eg">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="/themes/elbalad/assets/images/favicon/manifest.json">
+
+    <link rel="apple-touch-icon" sizes="57x57" href="/themes/elbalad/assets/images/favicon/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="/themes/elbalad/assets/images/favicon/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/themes/elbalad/assets/images/favicon/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="/themes/elbalad/assets/images/favicon/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/themes/elbalad/assets/images/favicon/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/themes/elbalad/assets/images/favicon/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/themes/elbalad/assets/images/favicon/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/themes/elbalad/assets/images/favicon/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/themes/elbalad/assets/images/favicon/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/themes/elbalad/assets/images/favicon/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/themes/elbalad/assets/images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/themes/elbalad/assets/images/favicon/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/themes/elbalad/assets/images/favicon/favicon-16x16.png">
+
+    <link rel="preconnect" href="https://www.google-analytics.com" crossorigin="">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin="">
+    <link rel="preconnect" href="https://www.gstatic.com" crossorigin="">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="">
+    <link rel="preconnect" href="https://www.google.com" crossorigin="">
+    <link rel="preconnect" href="https://www.facebook.com" crossorigin="">
+    <link rel="preconnect" href="https://www.twitter.com" crossorigin="">
+    <link rel="preconnect" href="https://www.youtube.com" crossorigin="">
+    <link rel="preconnect" href="https://cdn.fuseplatform.net" crossorigin="">
+    <link rel="preconnect" href="https://cdn.speakol.com" crossorigin="">
+
+    <meta name="theme-color" content="#21abe2">
+    <meta name="msapplication-TileColor" content="#252863">
+    <meta name="msapplication-TileImage" content="/themes/elbalad/assets/images/favicon/ms-icon-144x144.png">
+    <meta name="msapplication-starturl" content="صدى البلد" />
+    <meta name="msapplication-tooltip" content="صدى البلد" />
+
+        <title>صدى البلد  | فن&#160;وثقافة</title>
+        <meta name="keywords" content="فن&#160;وثقافة" />
+    <meta name="description" content="قسم الفن في موقع صدى البلد يقدم تغطية شاملة لجميع أنواع الفنون وأخبار الفنانين والموسيقى والسينما المسرح والأدب المصري والعربي&#160;والعالمي" />
+    <link rel="alternate" media="only screen and (max-width: 640px)" href="https://www.elbalad.news/category/8" />
+    <link rel="canonical" href="https://www.elbalad.news/category/8" />
+    <meta property="og:locale" content="ar_Ar" />
+        <meta property="og:type" content="website" />
+	<meta itemprop="image" content="https://www.elbalad.news/images/Shera.png" />
+	<meta itemprop="name" content="صدى البلد  | فن&#160;وثقافة" />
+	<meta itemprop="description" content="قسم الفن في موقع صدى البلد يقدم تغطية شاملة لجميع أنواع الفنون وأخبار الفنانين والموسيقى والسينما المسرح والأدب المصري والعربي&#160;والعالمي" />
+    <meta property="og:title" content="صدى البلد  | فن&#160;وثقافة" />
+    <meta property="og:description" content="قسم الفن في موقع صدى البلد يقدم تغطية شاملة لجميع أنواع الفنون وأخبار الفنانين والموسيقى والسينما المسرح والأدب المصري والعربي&#160;والعالمي" />
+    <meta property="og:url" content="https://www.elbalad.news/category/8" />
+    <meta property="og:site_name" content="صدى البلد" />
+    <meta property="fb:pages" content="278847558797035" />
+    <meta property="fb:app_id" content="" />
+    <meta property="og:image" content="https://www.elbalad.news/images/Shera.png" />
+    <meta name="twitter:creator" content="@ElBaladOfficial">
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:description" content="قسم الفن في موقع صدى البلد يقدم تغطية شاملة لجميع أنواع الفنون وأخبار الفنانين والموسيقى والسينما المسرح والأدب المصري والعربي&#160;والعالمي" />
+    <meta name="twitter:title" content="صدى البلد  | فن&#160;وثقافة" />
+    <meta name="twitter:image" content="https://www.elbalad.news/images/Shera.png" />
+
+
+    <link rel="preload" href="/Content/critical.css?v=6" as="style">
+    <link rel="stylesheet" href="/Content/critical.css?v=6" media="all">
+
+    <link rel="preload" href="/Content/swiper-bundle.min.css" as="style">
+    <link rel="stylesheet" href="/Content/swiper-bundle.min.css" media="all">
+
+    <link rel="preload" href="/Content/index.css" as="style">
+    <link rel="stylesheet" href="/Content/index.css" media="all">
+
+    <link rel="preload" href="/Content/sticky.css" as="style">
+    <link rel="stylesheet" href="/Content/sticky.css" media="all">
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5Y1MZ8E8E5"></script>
+
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-5Y1MZ8E8E5');
+    </script>
+
+    
+    <meta name="robots" content="max-snippet:-1,max-image-preview:large">
+    <link rel="alternate" type="text/xml" href="https://www.elbalad.news/rss.aspx" />
+    <link rel="alternate" type="application/rss+xml" href="https://www.elbalad.news/rss.aspx" />
+    <link rel="alternate" type="application/rss+xml" href="https://www.elbalad.news/rss.aspx?id=8" />
+
+            <link rel="next" href="https://www.elbalad.news/category/8?page=2" />
+
+
+    <script type="application/ld+json">
+          {
+          "@context": "http://schema.org",
+          "@type": "WebSite",
+          "name": "صدى البلد  | فن&#160;وثقافة",
+          "@url": "https://www.elbalad.news/category/8",
+          "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.elbalad.news/themes/elbalad/assets/images/logo-d.png"
+          },
+          "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://www.elbalad.news/search/term?w={search_term_string}/1",
+          "query-input": "required name=search_term_string"
+          },
+           "sameAs": [
+             "https://www.facebook.com/ElBaladOfficial",
+             "https://twitter.com/ElBaladOfficial",
+             "https://www.youtube.com/c/ElBaladOfficial" ,
+             "https://www.instagram.com/ElBaladOfficial/",
+             "https://nabd.com/elbaladnews"
+                 ]
+          }
+    </script>
+
+
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@id": "https://www.elbalad.news/",
+                "name": "صدى البلد"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@id": "https://www.elbalad.news/category/8",
+                "name": "صدى البلد  | فن&#160;وثقافة"
+              }
+            }
+          ]
+        }
+    </script>
+
+        <script type="application/ld+json">
+         {
+           "@context": "https://schema.org",
+           "@type": "ItemList",
+           "itemListElement": [
+{"@type":"ListItem","position":1,"url":"https://www.elbalad.news/7231397"},{"@type":"ListItem","position":2,"url":"https://www.elbalad.news/7231380"},{"@type":"ListItem","position":3,"url":"https://www.elbalad.news/7231349"},{"@type":"ListItem","position":4,"url":"https://www.elbalad.news/7231324"},{"@type":"ListItem","position":5,"url":"https://www.elbalad.news/7231291"},{"@type":"ListItem","position":6,"url":"https://www.elbalad.news/7231245"},{"@type":"ListItem","position":7,"url":"https://www.elbalad.news/7231274"},{"@type":"ListItem","position":8,"url":"https://www.elbalad.news/7231239"},{"@type":"ListItem","position":9,"url":"https://www.elbalad.news/7231249"},{"@type":"ListItem","position":10,"url":"https://www.elbalad.news/7231229"}           ]
+         }
+        </script>
+    <link href="/Content/simplePagination.min.css" rel="stylesheet" />
+    <link rel="preload" href="/Content/list.css" media="all">
+    <link rel="stylesheet" href="/Content/list.css" media="all">
+
+
+
+        <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+        <script>
+            window.googletag = window.googletag || { cmd: [] };
+
+            googletag.cmd.push(function () {
+
+                // Leaderboard: wide on desktop, rectangle on mobile
+                var mapLeaderboard = googletag.sizeMapping()
+                    .addSize([1024, 0], [[970, 90], [728, 90]])
+                    .addSize([768, 0], [[728, 90]])
+                    .addSize([0, 0], [[336, 280], [300, 250]])
+                    .build();
+
+                // Rectangle (MPU): same sizes on every screen
+                var mapMpu = googletag.sizeMapping()
+                    .addSize([768, 0], [[336, 280], [300, 250]])
+                    .addSize([0, 0], [[336, 280], [300, 250]])
+                    .build();
+
+                googletag.defineSlot('/26140141/elbalad/article_top_728x90',
+                    [[728, 90], [970, 90], [336, 280], [300, 250]], 'div-article-top')
+                    .defineSizeMapping(mapLeaderboard).addService(googletag.pubads());
+                googletag.defineSlot('/26140141/elbalad/article_nav_728x90',
+                    [[728, 90], [970, 90], [336, 280], [300, 250]], 'div-article-nav')
+                    .defineSizeMapping(mapLeaderboard).addService(googletag.pubads());
+                googletag.defineSlot('/26140141/elbalad/article_mpu1_336x280',
+                    [[336, 280], [300, 250]], 'div-article-mpu1')
+                    .defineSizeMapping(mapMpu).addService(googletag.pubads());
+                googletag.defineSlot('/26140141/elbalad/article_mpu2_336x280',
+                    [[336, 280], [300, 250]], 'div-article-mpu2')
+                    .defineSizeMapping(mapMpu).addService(googletag.pubads());
+                googletag.defineSlot('/26140141/elbalad/article_mpu3_336x280',
+                    [[336, 280], [300, 250]], 'div-article-mpu3')
+                    .defineSizeMapping(mapMpu).addService(googletag.pubads());
+
+                googletag.pubads().enableSingleRequest();   // one request for all slots
+				googletag.pubads().collapseEmptyDivs();     // hide the div when unfilled
+				googletag.enableServices();
+
+            });
+        </script>
+
+</head>
+<body class="rtl" style="padding: 50px 0px 0px;">
+    <link href="/Content/index2.css" rel="stylesheet" />
+    <div class="sites">
+
+        <a class="tv" href="https://elbaladtv.net/" title="قناة صدى البلد">
+            <img src="/themes/elbalad/assets/images/tv.png" width="53" height="40" alt="قناة صدى البلد" title="قناة صدى البلد" loading="lazy" />
+        </a>
+        <a class="sport" href="https://www.elbaladsport.com/" title="البلد سبورت" target="_blank">
+            <img src="/themes/elbalad/assets/images/sport.png" width="103" height="40" alt="البلد سبورت" title="البلد سبورت" loading="lazy" />
+        </a>
+        <a href="https://edu.see.news/" title="صدى البلد جامعات" target="_blank">
+            <img src="/themes/elbalad/assets/images/edu.png" width="91" height="40" alt="صدى البلد جامعات" title="صدى البلد جامعات" loading="lazy" />
+        </a>
+        <a href="https://aqarat.see.news/" title="صدى البلد عقارات" target="_blank">
+            <img src="/themes/elbalad/assets/images/rs.png" width="57" height="40" alt="صدى البلد عقارات" title="صدى البلد عقارات" loading="lazy" />
+        </a>
+        <a href="https://see.news/" title="Sada Elbalad english" target="_blank">
+            <img src="/themes/elbalad/assets/images/see.png" width="65" height="40" alt="Sada Elbalad english" title="Sada Elbalad english" loading="lazy" />
+        </a>
+    </div>
+
+    
+
+    <header>
+        <div class="top">
+            <div class="container">
+                <style>
+                    .swiper-mrq {
+                        width: 100%;
+                        height: 100%;
+                        position: relative;
+                        background: #333333;
+                        float: right;
+                    }
+
+                        .swiper-mrq .swiper-wrapper {
+                            -webkit-transition-timing-function: linear !important;
+                            transition-timing-function: linear !important;
+                            position: relative;
+                        }
+
+                        .swiper-mrq .swiper-slide {
+                            text-align: center;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            width: auto;
+                            position: relative;
+                            overflow: hidden;
+                            padding: 0 10px;
+                            position: relative;
+                        }
+
+                            .swiper-mrq .swiper-slide a {
+                                font-size: 16px;
+                                color: #fff;
+                                position: relative;
+                                display: block;
+                                white-space: nowrap;
+                                line-height: 30px;
+                                padding-right: 50px;
+                                font-weight: bold;
+                                direction: rtl;
+                            }
+
+                                .swiper-mrq .swiper-slide a:before {
+                                    content: "";
+                                    width: 30px;
+                                    height: 30px;
+                                    background: url("https://www.elbalad.news/themes/elbalad/assets/images/favicon/apple-icon-180x180.png") no-repeat center;
+                                    background-size: contain;
+                                    position: absolute;
+                                    right: 0;
+                                    top: 0;
+                                }
+                </style>
+                <div class="marq">
+                    <div class="name">
+                        <svg class="icon">
+                            <use xlink:href="/themes/elbalad/assets/images/icons.svg#rss"></use>
+                        </svg>
+                        عاجل
+                    </div>
+                    <div class="cont">
+                            <div class="swiper-container swiper-mrq" dir="ltr">
+        <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <a href="https://www.elbalad.news/7231381" title="قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027">
+                        قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027
+                    </a>
+                </div>
+                <div class="swiper-slide">
+                    <a href="https://www.elbalad.news/7231382" title="التأمين الصحي الشامل تتيح جراحات دقيقة وعلاجات متقدمة في 6 محافظات">
+                        التأمين الصحي الشامل تتيح جراحات دقيقة وعلاجات متقدمة في 6 محافظات
+                    </a>
+                </div>
+                <div class="swiper-slide">
+                    <a href="https://www.elbalad.news/7231392" title="إيران تعلن البحرية الأسترالية منظمة إرهابية">
+                        إيران تعلن البحرية الأسترالية منظمة إرهابية
+                    </a>
+                </div>
+                <div class="swiper-slide">
+                    <a href="https://www.elbalad.news/7231383" title="حسن الخاتمة.. وفاة مدير مدرسة دمنهور الميكانيكية سابقا بعد أداء العمرة">
+                        حسن الخاتمة.. وفاة مدير مدرسة دمنهور الميكانيكية سابقا بعد أداء العمرة
+                    </a>
+                </div>
+                <div class="swiper-slide">
+                    <a href="https://www.elbalad.news/7231386" title="وداعا ساعي البريد.. أوروبا تتجه لإنهاء عصر الرسائل الورقية وخدمات توصيلها">
+                        وداعا ساعي البريد.. أوروبا تتجه لإنهاء عصر الرسائل الورقية وخدمات توصيلها
+                    </a>
+                </div>
+                <div class="swiper-slide">
+                    <a href="https://www.elbalad.news/7231377" title="وفاة الشيخ أحمد عامر معلم القرآن.. رحلة طويلة لتعليم أحكام التجويد">
+                        وفاة الشيخ أحمد عامر معلم القرآن.. رحلة طويلة لتعليم أحكام التجويد
+                    </a>
+                </div>
+                <div class="swiper-slide">
+                    <a href="https://www.elbalad.news/7231371" title="الأسهم الصينية تسجل أسوأ خسائر أسبوعية في شهرين بسبب قيود أمريكية">
+                        الأسهم الصينية تسجل أسوأ خسائر أسبوعية في شهرين بسبب قيود أمريكية
+                    </a>
+                </div>
+                <div class="swiper-slide">
+                    <a href="https://www.elbalad.news/7231368" title="تصاعد التوتر بين أمريكا والصين بشأن كوبا.. بكين: سندافع عن الجزيرة">
+                        تصاعد التوتر بين أمريكا والصين بشأن كوبا.. بكين: سندافع عن الجزيرة
+                    </a>
+                </div>
+                <div class="swiper-slide">
+                    <a href="https://www.elbalad.news/7231370" title="قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027.. صور">
+                        قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027.. صور
+                    </a>
+                </div>
+                <div class="swiper-slide">
+                    <a href="https://www.elbalad.news/7231108" title="سعر الجنيه الذهب اليوم الجمعة 25 ديسمبر 2026">
+                        سعر الجنيه الذهب اليوم الجمعة 25 ديسمبر 2026
+                    </a>
+                </div>
+                <div class="swiper-slide">
+                    <a href="https://www.elbalad.news/7231365" title="استمرار انخفاض الحرارة وأمطار.. الأرصاد تكشف تفاصيل الطقس الأيام القادمة">
+                        استمرار انخفاض الحرارة وأمطار.. الأرصاد تكشف تفاصيل الطقس الأيام القادمة
+                    </a>
+                </div>
+                <div class="swiper-slide">
+                    <a href="https://www.elbalad.news/7231357" title="محمد صلاح يتفوق على ساكا.. الملك المصري ضمن أفضل 10 أجنحة في العالم لعام 2026">
+                        محمد صلاح يتفوق على ساكا.. الملك المصري ضمن أفضل 10 أجنحة في العالم لعام 2026
+                    </a>
+                </div>
+        </div>
+    </div>
+
+                    </div>
+                </div>
+                <div class="search-inline">
+                    <form action="/search/term">
+                        <div class="fc">
+                            <label for="search" class="hide"> البحث</label>
+                            <input name="w" id="search" type="text" class="form-control input-sm" minlength="3" maxlength="64" placeholder="البحث فى الموقع " required="">
+                        </div>
+                        <button type="submit" class="btn" aria-label="search" for="w">
+                            <span class="sr-only">بحث</span>
+                            <svg class="icon">
+                                <use xlink:href="/themes/elbalad/assets/images/icons.svg#magnifying-glass"></use>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+                <a href="https://www.elbalad.news" class="btn btn-primary en" target="_blank" title="sada elbalad english">
+                    <img src="/themes/elbalad/assets/images/en.svg" alt="english" width="20" height="20" loading="lazy"> EN
+                </a>
+            </div>
+        </div>
+        <div class="md">
+            <div class="container">
+                <div class="logo-area">
+                    <a href="/" class="logo" title="صدى البلد" style="position:relative;">
+                        
+
+                        <img class="dark-logo"
+                             src="/themes/elbalad/assets/images/logo-d.png"
+                             width="320" height="113"
+                             title="صدى البلد"
+                             alt="صدى البلد">
+
+                        <img class="light-logo"
+                             src="/themes/elbalad/assets/images/logo-w.png"
+                             width="320" height="113"
+                             title="صدى البلد"
+                             alt="صدى البلد">
+                    </a>
+                    <div class="admin" style="margin-right:60px">
+                        <div class="item">
+                            <div class="title">
+                                الإشراف العام
+                            </div>
+                            <div class="name">
+                                إلهام أبو الفتح
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="title">
+                                رئيس التحرير
+                            </div>
+                            <div class="name lg">
+                                طه جبريل
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="left-area">
+                    <div class="adfull m">
+                        <div class="cont">
+
+                                <div id="div-article-top">
+                                    <script>
+                                        googletag.cmd.push(function () { googletag.display('div-article-top'); });
+                                    </script>
+                                </div>
+
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-stick">
+            <div id="navbar">
+                <nav class="navbar">
+                    <div class="container">
+                        <div class="nav-item-mobile">
+                            <a href="#" class="btn btn-primary menu" data-pushbar-target="menu" title="menu" rel="nofollow">
+                                <svg class="icon">
+                                    <use xlink:href="/themes/elbalad/assets/images/icons.svg#list" />
+                                </svg>
+                            </a>
+                            <a href="/" class="logo" title="صدى البلد" style="position:relative;">
+                                <img src="/themes/elbalad/assets/images/logo-d.png"
+                                     width="65" height="50"
+                                     loading="lazy"
+                                     title="صدى البلد"
+                                     alt="صدى البلد">
+                                <img style="width: auto;height: 50px;position: absolute;left: -60px;top: 5px;"
+                                    src="/themes/elbalad/assets/images/نصر اكتوبر المجيد 1973.png"
+                                    width="50" height="50"
+                                    title="نصر اكتوبر المجيد 1973" alt="نصر اكتوبر المجيد 1973">
+                            </a>
+                            <a href="#" class="btn btn-primary search" onclick="openSearch()" title="search" rel="nofollow">
+                                <svg class="icon">
+                                    <use xlink:href="/themes/elbalad/assets/images/icons.svg#magnifying-glass" />
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="navbar-collapse">
+                            <div class="logo-area">
+                                <a href="/" class="logo" title="صدى البلد">
+                                    <img src="/themes/elbalad/assets/images/logo-w.png"
+                                         loading="lazy"
+                                         width="72"
+                                         height="55"
+                                         alt="صدى البلد"
+                                         title="صدى البلد">
+                                </a>
+                            </div>
+
+                                <ul class="navbar-nav">
+                    <li class="nav-item 1">
+                        <a class="nav-link" aria-current="page" href="https://www.elbalad.news/" target="_self" title="صدى البلد">
+                            الرئيسية
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/0?props=topstory" target="_self" title="اهم الاخبار">
+                            اهم الاخبار
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/1" target="_top" title="أخبار البلد">
+                            أخبار البلد
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/4" target="_self" title="حوادث">
+                            حوادث
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/5" target="_self" title="رياضة">
+                            رياضة
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/8" target="_self" title="فن وثقافة">
+                            فن وثقافة
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/7" target="_self" title="توك شو">
+                            توك شو
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/10" target="_self" title="مرأة ومنوعات">
+                            مرأة ومنوعات
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/14" target="_self" title="ديني">
+                            ديني
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/9" target="_self" title="أخبار العالم">
+                            أخبار العالم
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/4023" target="_self" title="أصل الحكاية">
+                            أصل الحكاية
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                <a href="#" class="nav-link menu" data-pushbar-target="menu" title="menu" rel="nofollow">
+                    <svg class="icon ">
+                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#list" />
+                    </svg>
+                    <span> القائمة</span>
+                </a>
+            </li>
+    </ul>
+
+
+                            <div class="left-btns">
+                                <a href="#" class="btn btn-primary menu" data-pushbar-target="menu" title="menu" rel="nofollow">
+                                    <svg class="icon">
+                                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#list" />
+                                    </svg>
+                                    القائمة
+                                </a>
+                                <a href="#" class="btn btn-primary search" onclick="openSearch()" title="search" rel="nofollow">
+                                    <svg class="icon">
+                                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#magnifying-glass" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+
+
+        <div class="scroll-wrapper-mobile">
+                <ul class="navbar-nav">
+                    <li class="nav-item 1">
+                        <a class="nav-link" aria-current="page" href="https://www.elbalad.news/" target="_self" title="صدى البلد">
+                            الرئيسية
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/0?props=topstory" target="_self" title="اهم الاخبار">
+                            اهم الاخبار
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/1" target="_top" title="أخبار البلد">
+                            أخبار البلد
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/4" target="_self" title="حوادث">
+                            حوادث
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/5" target="_self" title="رياضة">
+                            رياضة
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/8" target="_self" title="فن وثقافة">
+                            فن وثقافة
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/7" target="_self" title="توك شو">
+                            توك شو
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/10" target="_self" title="مرأة ومنوعات">
+                            مرأة ومنوعات
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/14" target="_self" title="ديني">
+                            ديني
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/9" target="_self" title="أخبار العالم">
+                            أخبار العالم
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/4023" target="_self" title="أصل الحكاية">
+                            أصل الحكاية
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                <a href="#" class="nav-link menu" data-pushbar-target="menu" title="menu" rel="nofollow">
+                    <svg class="icon ">
+                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#list" />
+                    </svg>
+                    <span> القائمة</span>
+                </a>
+            </li>
+    </ul>
+
+        </div>
+        <div class="admin mobile">
+            <div class="item">
+                <div class="title">
+                    الإشراف العام
+                </div>
+                <div class="name">
+                    إلهام أبو الفتح
+                </div>
+            </div>
+            <div class="item">
+                <div class="title">
+                    رئيس التحرير
+                </div>
+                <div class="name">
+                    طه جبريل
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="sponser-cont" style="float: right; width:100%; z-index: 3333;">
+            <div class="stick stick-r" style="height: 0;">
+                <div class="sponser right" id="stick-r" data-margin-top="60px">
+                    
+
+                </div>
+            </div>
+            <div class="stick stick-l" style="height: 0;">
+                <div class="sponser left  " id="stick-l" data-margin-top="60px">
+                    
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <link href="/Content/home.css?v2" rel="stylesheet" media="all" />
+
+    <style>
+
+        .topstory .ts-thumbs .img-cont {
+            max-width: 100%;
+        }
+
+        .tn-prv, .tn-nxt {
+            background: rgb(194 43 37 / 74%) !important;
+            width: 40px;
+            border-radius: 3px;
+            top: 20% !important;
+        }
+
+        .tn-prv {
+            right: 0 !important;
+        }
+
+        .tn-nxt {
+            left: 0 !important;
+        }
+
+            .tn-prv:after, .tn-nxt:after {
+                color: #fff !important;
+                font-size: 30px !important;
+            }
+    </style>
+
+
+
+
+    
+
+    <style>
+
+        .news-list .txt-cont h3 {
+            font-size: 18px;
+        }
+
+        @media(min-width: 1200px) {
+            .news-list .txt-cont h3 {
+                font-size: 20px;
+            }
+        }
+
+        time {
+            color: #808080;
+            line-height: 32px;
+        }
+
+        .news-list .item-article .txt-cont h3 {
+            height: auto;
+            max-height: none;
+            margin-top: 10px;
+        }
+
+
+        .news-list .item-article .txt-cont .writer {
+            width: auto !important;
+            background: transparent;
+            border: 1px solid #056fab;
+            color: #056fab;
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+
+        @media(min-width: 768px) {
+            .news-list .item-article .img-cont {
+                width: 180px;
+                height: 180px;
+            }
+
+            .news-list .item-article .txt-cont .writer {
+                width: auto !important;
+                font-size: 20px;
+                white-space: nowrap;
+                max-width: 100%;
+                text-overflow: ellipsis;
+            }
+
+            .news-list .item-article .txt-cont {
+                width: calc(100% - 180px);
+            }
+        }
+    </style>
+    <main>
+        <div class="container main">
+            <div class="container">
+                <div class="row">
+                    <div class="adfull m" style="margin: auto; text-align: center; width: 100%; max-width: 970px; min-height: 280px; padding: 0px; margin-bottom: 10px;">
+                        <div class="cont">
+                            <div id="div-article-nav">
+                                <script>
+                                    googletag.cmd.push(function () { googletag.display('div-article-nav'); });
+                                </script>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="featured-list">
+                    <div class="swiper-container tn-swiper">
+        <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="item-card">
+                        <a href="https://www.elbalad.news/7231381" title="قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027">
+                            <div class="img-cont">
+                                <img class="lazyload"
+                                     src="/themes/elbalad/assets/images/no.jpg"
+                                     data-src="https://media.elbalad.news/2026/12/large/18241058786985202612250133483348.jpg"
+                                     title="قبول دفعة جديدة من المجندين بالقوات المسلحة"
+                                     alt="قبول دفعة جديدة من المجندين بالقوات المسلحة"
+                                     onerror="this.src='/images/onerror/Large600x338.jpg'"
+                                     width="740"
+                                     height="416">
+                            </div>
+                            <div class="txt-cont">
+                                <h3>
+                                    قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027
+                                </h3>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="item-card">
+                        <a href="https://www.elbalad.news/7231382" title="التأمين الصحي الشامل تتيح جراحات دقيقة وعلاجات متقدمة في 6 محافظات">
+                            <div class="img-cont">
+                                <img class="lazyload"
+                                     src="/themes/elbalad/assets/images/no.jpg"
+                                     data-src="https://media.elbalad.news/2026/12/large/5691321401366202612250133483348.jpg"
+                                     title="التأمين الصحي الشامل"
+                                     alt="التأمين الصحي الشامل"
+                                     onerror="this.src='/images/onerror/Large600x338.jpg'"
+                                     width="740"
+                                     height="416">
+                            </div>
+                            <div class="txt-cont">
+                                <h3>
+                                    التأمين الصحي الشامل تتيح جراحات دقيقة وعلاجات متقدمة في 6 محافظات
+                                </h3>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="item-card">
+                        <a href="https://www.elbalad.news/7231392" title="إيران تعلن البحرية الأسترالية منظمة إرهابية">
+                            <div class="img-cont">
+                                <img class="lazyload"
+                                     src="/themes/elbalad/assets/images/no.jpg"
+                                     data-src="https://media.elbalad.news/2026/12/large/759129037262202612250139293929.jpg"
+                                     title="أرشيفي "
+                                     alt="أرشيفي "
+                                     onerror="this.src='/images/onerror/Large600x338.jpg'"
+                                     width="740"
+                                     height="416">
+                            </div>
+                            <div class="txt-cont">
+                                <h3>
+                                    إيران تعلن البحرية الأسترالية منظمة إرهابية
+                                </h3>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="item-card">
+                        <a href="https://www.elbalad.news/7231383" title="حسن الخاتمة.. وفاة مدير مدرسة دمنهور الميكانيكية سابقا بعد أداء العمرة">
+                            <div class="img-cont">
+                                <img class="lazyload"
+                                     src="/themes/elbalad/assets/images/no.jpg"
+                                     data-src="https://media.elbalad.news/2026/12/large/829151280842202612250134553455.jpg"
+                                     title="محافظة البحيرة"
+                                     alt="محافظة البحيرة"
+                                     onerror="this.src='/images/onerror/Large600x338.jpg'"
+                                     width="740"
+                                     height="416">
+                            </div>
+                            <div class="txt-cont">
+                                <h3>
+                                    حسن الخاتمة.. وفاة مدير مدرسة دمنهور الميكانيكية سابقا بعد أداء العمرة
+                                </h3>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="item-card">
+                        <a href="https://www.elbalad.news/7231386" title="وداعا ساعي البريد.. أوروبا تتجه لإنهاء عصر الرسائل الورقية وخدمات توصيلها">
+                            <div class="img-cont">
+                                <img class="lazyload"
+                                     src="/themes/elbalad/assets/images/no.jpg"
+                                     data-src="https://media.elbalad.news/2026/12/large/18241058786985202612250135503550.jpg"
+                                     title=" خدمات البريد في أوروبا"
+                                     alt=" خدمات البريد في أوروبا"
+                                     onerror="this.src='/images/onerror/Large600x338.jpg'"
+                                     width="740"
+                                     height="416">
+                            </div>
+                            <div class="txt-cont">
+                                <h3>
+                                    وداعا ساعي البريد.. أوروبا تتجه لإنهاء عصر الرسائل الورقية وخدمات توصيلها
+                                </h3>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="item-card">
+                        <a href="https://www.elbalad.news/7231377" title="وفاة الشيخ أحمد عامر معلم القرآن.. رحلة طويلة لتعليم أحكام التجويد">
+                            <div class="img-cont">
+                                <img class="lazyload"
+                                     src="/themes/elbalad/assets/images/no.jpg"
+                                     data-src="https://media.elbalad.news/2026/12/large/6281478086012202612250130543054.jpg"
+                                     title="وفاة الشيخ أحمد عامر"
+                                     alt="وفاة الشيخ أحمد عامر"
+                                     onerror="this.src='/images/onerror/Large600x338.jpg'"
+                                     width="740"
+                                     height="416">
+                            </div>
+                            <div class="txt-cont">
+                                <h3>
+                                    وفاة الشيخ أحمد عامر معلم القرآن.. رحلة طويلة لتعليم أحكام التجويد
+                                </h3>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="item-card">
+                        <a href="https://www.elbalad.news/7231371" title="الأسهم الصينية تسجل أسوأ خسائر أسبوعية في شهرين بسبب قيود أمريكية">
+                            <div class="img-cont">
+                                <img class="lazyload"
+                                     src="/themes/elbalad/assets/images/no.jpg"
+                                     data-src="https://media.elbalad.news/2026/12/large/18241058786985202612250128512851.jpg"
+                                     title="الأسهم الصينية "
+                                     alt="الأسهم الصينية "
+                                     onerror="this.src='/images/onerror/Large600x338.jpg'"
+                                     width="740"
+                                     height="416">
+                            </div>
+                            <div class="txt-cont">
+                                <h3>
+                                    الأسهم الصينية تسجل أسوأ خسائر أسبوعية في شهرين بسبب قيود أمريكية
+                                </h3>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="item-card">
+                        <a href="https://www.elbalad.news/7231368" title="تصاعد التوتر بين أمريكا والصين بشأن كوبا.. بكين: سندافع عن الجزيرة">
+                            <div class="img-cont">
+                                <img class="lazyload"
+                                     src="/themes/elbalad/assets/images/no.jpg"
+                                     data-src="https://media.elbalad.news/2026/12/large/1828634639819202612250127262726.jpg"
+                                     title="لافتات مؤيدة للنظام الكوبي في هافانا"
+                                     alt="لافتات مؤيدة للنظام الكوبي في هافانا"
+                                     onerror="this.src='/images/onerror/Large600x338.jpg'"
+                                     width="740"
+                                     height="416">
+                            </div>
+                            <div class="txt-cont">
+                                <h3>
+                                    تصاعد التوتر بين أمريكا والصين بشأن كوبا.. بكين: سندافع عن الجزيرة
+                                </h3>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="item-card">
+                        <a href="https://www.elbalad.news/7231370" title="قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027.. صور">
+                            <div class="img-cont">
+                                <img class="lazyload"
+                                     src="/themes/elbalad/assets/images/no.jpg"
+                                     data-src="https://media.elbalad.news/2026/12/large/6231252060561202612250128362836.jpg"
+                                     title="قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027"
+                                     alt="قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027"
+                                     onerror="this.src='/images/onerror/Large600x338.jpg'"
+                                     width="740"
+                                     height="416">
+                            </div>
+                            <div class="txt-cont">
+                                <h3>
+                                    قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027.. صور
+                                </h3>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="item-card">
+                        <a href="https://www.elbalad.news/7231108" title="سعر الجنيه الذهب اليوم الجمعة 25 ديسمبر 2026">
+                            <div class="img-cont">
+                                <img class="lazyload"
+                                     src="/themes/elbalad/assets/images/no.jpg"
+                                     data-src="https://media.elbalad.news/2026/12/large/6811152715358202612161014481448.jpg"
+                                     title="الجنيه الذهب في محلات الصاغة"
+                                     alt="الجنيه الذهب في محلات الصاغة"
+                                     onerror="this.src='/images/onerror/Large600x338.jpg'"
+                                     width="740"
+                                     height="416">
+                            </div>
+                            <div class="txt-cont">
+                                <h3>
+                                    سعر الجنيه الذهب اليوم الجمعة 25 ديسمبر 2026
+                                </h3>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+        </div>
+        <div class="tn-prv swiper-button-prev"></div>
+        <div class="tn-nxt swiper-button-next"></div>
+    </div>
+
+            </div>
+            <div class="list-title" style="margin-bottom:30px">
+                <a href="https://www.elbalad.news/category/8" title="فن&#160;وثقافة">
+                    <h1>فن&#160;وثقافة</h1>
+                </a>
+            </div>
+
+            <div class="row">
+                <div class="col-8 right-col">
+                    <div class="block">
+                        <div class="cont">
+                            <div class="news-list">
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231397" title="أسوان تزين جبل أبو الهوا بصورة ضخمة لمحمد منير قبل العزاء الشعبي للكينج">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/774952629664202612250147224722.jpg"
+                                                     title="صورة محمد منير على جبل ابو الهوا"
+                                                     alt="صورة محمد منير على جبل ابو الهوا"
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    أسوان تزين جبل أبو الهوا بصورة ضخمة لمحمد منير قبل العزاء الشعبي للكينج
+                                                </h3>
+                                                <time class="time" style="color:#900">
+                                                    25/12/2026 01:48 م
+                                                </time>
+                                                <p>
+                                                    في لفتة مؤثرة لتخليد ذكرى الفنان الراحل محمد منير، تزين جبل أبو الهوا بمحافظة أسوان بصورة كبيرة للكينج
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231380" title="درة تتألق في أحدث ظهور">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/774952629664202612250130553055.jpg"
+                                                     title="درة"
+                                                     alt="درة"
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    درة تتألق في أحدث ظهور
+                                                </h3>
+                                                <time class="time" style="color:#900">
+                                                    25/12/2026 01:42 م
+                                                </time>
+                                                <p>
+                                                    شاركت الفنانة درة صورة جديدة لها في أحدث ظهور عبر حسابها الشخصي 
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231349" title="معرض القاهرة للكتاب يحتفي برائد التنوير أحمد لطفي السيد شخصية الدورة الـ 58">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/1824105878698520261225010548548.jpg"
+                                                     title="رائد التنوير أحمد لطفي السيد"
+                                                     alt="رائد التنوير أحمد لطفي السيد"
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    معرض القاهرة للكتاب يحتفي برائد التنوير أحمد لطفي السيد شخصية الدورة الـ 58
+                                                </h3>
+                                                <time class="time" style="color:#900">
+                                                    25/12/2026 01:08 م
+                                                </time>
+                                                <p>
+                                                     يحرص معرض القاهرة الدولي للكتاب كل عام على اختيار شخصية مميزة لإلقاء الضوء على إنجازاتها وتكريمها، وفي لفتة ثقافية تستحضر جذور التنوير والنهضة الفكرية الحديثة، وقع اختيار اللجنة الاستشارية العليا للم
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231324" title="غادة طلعت تنعى محمد منير بكلمات مؤثرة: قلبي متكسر ومش لاقية كلام">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/774952629664202612251240374037.jpg"
+                                                     title="غادة طلعت"
+                                                     alt="غادة طلعت"
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    غادة طلعت تنعى محمد منير بكلمات مؤثرة: قلبي متكسر ومش لاقية كلام
+                                                </h3>
+                                                <time class="time" style="color:#900">
+                                                    25/12/2026 12:42 م
+                                                </time>
+                                                <p>
+                                                    نعت الفنانة غادة طلعت الفنان الراحل محمد منير، معبرة عن حزنها الشديد لرحيله
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231291" title="المخرج عبد العزيز السكري.. صاحب &#171;ألف ليلة وليلة&#187; ورحلة فنية حافلة انتهت بالابتعاد عن الأضواء">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/591267310218202612251156125612.jpg"
+                                                     title="عبد العزيز السكري "
+                                                     alt="عبد العزيز السكري "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    المخرج عبد العزيز السكري.. صاحب &#171;ألف ليلة وليلة&#187; ورحلة فنية حافلة انتهت بالابتعاد عن الأضواء
+                                                </h3>
+                                                <time class="time" style="color:#900">
+                                                    25/12/2026 12:02 م
+                                                </time>
+                                                <p>
+                                                    رحل عن عالمنا خلال الساعات الماضية المخرج الكبير عبد العزيز السكري،تاركًا عدد من الاعمال التي تظل من العلامات المميزة في تاريخ الدراما التليفزيونية المصرية. 
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231245" title="تفاصيل القائمة الكاملة والأعمال الفائزة بجوائز مهرجان وهران 2026">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/581196690468020261225110036036.jpg"
+                                                     title="مهرجان وهران"
+                                                     alt="مهرجان وهران"
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    تفاصيل القائمة الكاملة والأعمال الفائزة بجوائز مهرجان وهران 2026
+                                                </h3>
+                                                <time class="time" style="color:#900">
+                                                    25/12/2026 12:00 م
+                                                </time>
+                                                <p>
+                                                    أسدل مهرجان وهران الدولي للفيلم العربي الستار على فعاليات دورته الرابعة عشرة، مساء 24 ديسمبر 2026، بالإعلان عن الأعمال الفائزة
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231274" title="وفاة المخرج عبد العزيز السكري.. صلاة الجنازة بعد صلاة العصر">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/591267310218202612251139173917.jpg"
+                                                     title="عبد العزيز السكري "
+                                                     alt="عبد العزيز السكري "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    وفاة المخرج عبد العزيز السكري.. صلاة الجنازة بعد صلاة العصر
+                                                </h3>
+                                                <time class="time" style="color:#900">
+                                                    25/12/2026 11:42 ص
+                                                </time>
+                                                <p>
+                                                    توفي المخرج عبد العزيز السكري، بحسب ما اعلن نجله رامي، عبر صفحته علي موقع التواصل الاجتماعي فيسبوك. 
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231239" title="&#171;هجرة&#187; يحصد الوهر الذهبي في مهرجان وهران الدولي للفيلم العربي">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/5811966904680202612251053585358.jpg"
+                                                     title="فيلم هجرة"
+                                                     alt="فيلم هجرة"
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    &#171;هجرة&#187; يحصد الوهر الذهبي في مهرجان وهران الدولي للفيلم العربي
+                                                </h3>
+                                                <time class="time" style="color:#900">
+                                                    25/12/2026 11:20 ص
+                                                </time>
+                                                <p>
+                                                    تدور أحداث الفيلم عام 2001 حول جدة تنطلق برفقة حفيدتيها في رحلة إلى مكة المكرمة لأداء فريضة الحج
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231249" title="يارا السكري تخطف الأنظار من كواليس &quot;سلطان الديب&quot;">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/77495262966420261225110527527.jpg"
+                                                     title="يارا السكري "
+                                                     alt="يارا السكري "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    يارا السكري تخطف الأنظار من كواليس &quot;سلطان الديب&quot;
+                                                </h3>
+                                                <time class="time" style="color:#900">
+                                                    25/12/2026 11:08 ص
+                                                </time>
+                                                <p>
+                                                    شاركت الفنانة يارا السكري جمهورها مجموعة من الصور الجديدة من كواليس تصوير مسلسل &#171;سلطان الديب&#187;
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231229" title="ركين سعد تتوج بجائزة أفضل ممثلة في مهرجان وهران عن فيلم &#171;بومة&#187;">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2024/10/large/949/5/325.jpeg"
+                                                     title="ركين سعد "
+                                                     alt="ركين سعد "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    ركين سعد تتوج بجائزة أفضل ممثلة في مهرجان وهران عن فيلم &#171;بومة&#187;
+                                                </h3>
+                                                <time class="time" style="color:#900">
+                                                    25/12/2026 10:53 ص
+                                                </time>
+                                                <p>
+                                                    تدور أحداث الفيلم حول شابة نشأت على هامش المجتمع
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231074" title="&#171;ليل&#187; في الصدارة.. قائمة أكثر 10 مسلسلات مشاهدة في بلاد الشام 2026">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/59126731021820261225035302532.jpg"
+                                                     title="وننسي اللي كان "
+                                                     alt="وننسي اللي كان "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    &#171;ليل&#187; في الصدارة.. قائمة أكثر 10 مسلسلات مشاهدة في بلاد الشام 2026
+                                                </h3>
+                                                <time class="time" style="color:#900">
+                                                    25/12/2026 10:42 ص
+                                                </time>
+                                                <p>
+                                                    كشفت منصة &#171;MBC شاهد&#187; عن قائمة أكثر 10 مسلسلات مشاهدة في منطقة بلاد الشام خلال عام 2026، 
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231172" title="أحمد المسلماني: حضور رئيس الوزراء عزاء محمد منير يعكس تقدير مصر لدوره في تعزيز القوة الناعمة">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/774952629664202612250922312231.jpg"
+                                                     title="احمد المسلماني"
+                                                     alt="احمد المسلماني"
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    أحمد المسلماني: حضور رئيس الوزراء عزاء محمد منير يعكس تقدير مصر لدوره في تعزيز القوة الناعمة
+                                                </h3>
+                                                <time class="time" style="color:#900">
+                                                    25/12/2026 09:25 ص
+                                                </time>
+                                                <p>
+                                                    علق الكاتب أحمد المسلماني على حضور رئيس مجلس الوزراء مصطفى مدبولي، عزاء الفنان الراحل محمد منير
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231075" title="ماجدة خير الله: &#171;اللعبة 5&#187; أفضل عمل كوميدي في 2026">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/5/large/591267310218202605210111161116.jpg"
+                                                     title="اللعبة 5 "
+                                                     alt="اللعبة 5 "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    ماجدة خير الله: &#171;اللعبة 5&#187; أفضل عمل كوميدي في 2026
+                                                </h3>
+                                                <time class="time" style="color:#900">
+                                                    25/12/2026 09:23 ص
+                                                </time>
+                                                <p>
+                                                    كشفت الناقدة الكبيرة ماجدة خير الله عن رأيها في أفضل الأعمال الكوميدية التي عُرضت خارج الماراثون الرمضاني لعام 2026.
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231067" title="مش لايق عليا أني أبكي.. بسمة وهبة تودع محمد منير بالدموع">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/7401315767136202612250253195319.jpg"
+                                                     title="بسمة وهبي "
+                                                     alt="بسمة وهبي "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    مش لايق عليا أني أبكي.. بسمة وهبة تودع محمد منير بالدموع
+                                                </h3>
+                                                <time class="time" style="color:#900">
+                                                    25/12/2026 05:28 ص
+                                                </time>
+                                                <p>
+                                                    دخلت الإعلامية بسمة وهبة في نوبة من البكاء تأثرًا برحيل الفنان الكبير محمد منير، وذلك في مقطع فيديو نشرته عبر حسابها على مواقع التواصل الاجتماعي، ظهرت خلاله وهي تبكي على أنغام أغنيته &#171;مش لايق عليا أني
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231069" title="رحل الجسد وبقي الصوت والتاريخ.. حكيم يرثي محمد منير: ترك بصمة لا يمكن أن تتكرر">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/774952629664202612230220122012.jpg"
+                                                     title="محمد منير "
+                                                     alt="محمد منير "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    رحل الجسد وبقي الصوت والتاريخ.. حكيم يرثي محمد منير: ترك بصمة لا يمكن أن تتكرر
+                                                </h3>
+                                                <time class="time" style="color:#900">
+                                                    25/12/2026 03:22 ص
+                                                </time>
+                                                <p>
+                                                    نشر الفنان حكيم صورا له خلال مشاركته في استقبال عزاء الفنان الراحل محمد منير، الذي أقيم أمس الخميس بمسجد الشرطة في الشيخ زايد، وظهر خلالها وهو يقبل رأس شقيقة الراحل، في مشهد يعكس مشاعر الحزن والتقدير 
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7230999" title="لقطة مؤثرة من عزاء محمد منير.. حمزة العيلي يرفع يديه بالدعاء للكينج">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/8671077347724202612241132123212.jpg"
+                                                     title="حمزة العيلي "
+                                                     alt="حمزة العيلي "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    لقطة مؤثرة من عزاء محمد منير.. حمزة العيلي يرفع يديه بالدعاء للكينج
+                                                </h3>
+                                                <time class="time" style="color:#000">
+                                                    24/12/2026 11:41 م
+                                                </time>
+                                                <p>
+                                                    حرص الفنان حمزة العيلي على الدعاء للفنان الراحل محمد منير، خلال حضوره عزاءه المقام بمسجد الشرطة في الشيخ زايد.
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231004" title="&#171;سلامُ عليكِ&#187; .. ديوان شعري لـ محمد جميل">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/8775580207202612241140174017.jpg"
+                                                     title="&#171;سلامُ عليكِ&#187; .. ديوان شعري لـ محمد جميل"
+                                                     alt="&#171;سلامُ عليكِ&#187; .. ديوان شعري لـ محمد جميل"
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    &#171;سلامُ عليكِ&#187; .. ديوان شعري لـ محمد جميل
+                                                </h3>
+                                                <time class="time" style="color:#000">
+                                                    24/12/2026 11:41 م
+                                                </time>
+                                                <p>
+                                                    احتفلت أسرة صحيفة الأهرام بصدور الديوان الشعرى &quot;سلامُ عليكِ &quot; للكاتب الصحفى محمد جميل مساعد رئيس تحرير الأهرام، وذلك بحضور الكاتب الصحفي ماجد منير رئيس تحرير الأهرام، و علاء العطار رئيس تحرير بوابة ال
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7231000" title="وجبات طعام على روح الكينج.. لفتة إنسانية من محبي محمد منير في الإسماعيلية">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/726497641467202612241132503250.jpg"
+                                                     title="وجبات طعام علي روح منير "
+                                                     alt="وجبات طعام علي روح منير "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    وجبات طعام على روح الكينج.. لفتة إنسانية من محبي محمد منير في الإسماعيلية
+                                                </h3>
+                                                <time class="time" style="color:#000">
+                                                    24/12/2026 11:39 م
+                                                </time>
+                                                <p>
+                                                    شهدت محافظة الإسماعيلية توزيع وجبات طعام على روح الفنان الراحل محمد منير، في لفتة إنسانية تعبر عن محبة الجمهور وتقديره للفنان الكبير
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7230985" title="ياسمين رئيس تكشف تفاصيل دورها في مسلسل &#171;نجم الموسم&#187; مع أحمد فهمي رمضان 2027">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/870447685046202612241114491449.jpg"
+                                                     title="ياسمين رئيس وأحمد فهمي من مسلسل نجم الموسم"
+                                                     alt="ياسمين رئيس وأحمد فهمي من مسلسل نجم الموسم"
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    ياسمين رئيس تكشف تفاصيل دورها في مسلسل &#171;نجم الموسم&#187; مع أحمد فهمي رمضان 2027
+                                                </h3>
+                                                <time class="time" style="color:#000">
+                                                    24/12/2026 11:33 م
+                                                </time>
+                                                <p>
+                                                    نشرت النجمة ياسمين رئيس أول صورة تجمعها مع النجم أحمد فهمى من كواليس تصوير مسلسلها نجم الموسم برمضان 2027
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7230988" title="بسمة نبيل تنصح فتحي عبد الوهاب بنشر فيديوهات توعية في مسلسل عالم افتراضي">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/87044768504620261224112108218.jpg"
+                                                     title="بسمة نبيل تنصح فتحي عبد الوهاب بنشر فيديوهات توعية في مسلسل عالم افتراضي"
+                                                     alt="بسمة نبيل تنصح فتحي عبد الوهاب بنشر فيديوهات توعية في مسلسل عالم افتراضي"
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    بسمة نبيل تنصح فتحي عبد الوهاب بنشر فيديوهات توعية في مسلسل عالم افتراضي
+                                                </h3>
+                                                <time class="time" style="color:#000">
+                                                    24/12/2026 11:23 م
+                                                </time>
+                                                <p>
+                                                    ظهرت الفنانة بسمة نبيل (هالة) في أحداث الحلقة الثامنة من مسلسل عالم افتراضي تقدم نصيحة لـ فتحي عبد الوهاب (مستر
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7230980" title="الأوبرا تفتح نوافذ الأحلام احتفالاً بالكريسماس والعام الجديد">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/8671077347724202612241111591159.jpg"
+                                                     title="احتفالات دار الأوبرا المصرية بأعياد الكريسماس "
+                                                     alt="احتفالات دار الأوبرا المصرية بأعياد الكريسماس "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    الأوبرا تفتح نوافذ الأحلام احتفالاً بالكريسماس والعام الجديد
+                                                </h3>
+                                                <time class="time" style="color:#000">
+                                                    24/12/2026 11:14 م
+                                                </time>
+                                                <p>
+                                                    تحت لافتة كامل العدد واحتفالاً بأعياد الكريسماس والعام الجديد أطلقت دار الأوبرا المصرية برئاسة الدكتور رضا الوكيل عروض الباليه الكلاسيكى العالمى كسارة البندق لفرقة باليه أوبرا القاهرة بمصاحبة أوركسترا
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7230974" title="حكيم يواسي شقيقة الكينج خلال تلقيها العزاء في محمد منير">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/867107734772420261224110314314.jpg"
+                                                     title="حكيم يواسي شقيقة محمد منير "
+                                                     alt="حكيم يواسي شقيقة محمد منير "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    حكيم يواسي شقيقة الكينج خلال تلقيها العزاء في محمد منير
+                                                </h3>
+                                                <time class="time" style="color:#000">
+                                                    24/12/2026 11:08 م
+                                                </time>
+                                                <p>
+                                                    حرص الفنان حكيم على تقديم واجب العزاء لأسرة الفنان الراحل محمد منير، وظهر في صورة وهو يقبل رأس شقيقة الكينج، في أثناء مواساته لها خلال تلقي العزاء بمسجد الشرطة في الشيخ زايد.
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7230948" title="أحزانها تجددت.. أرملة هاني شاكر تحرص على حضور عزاء الكينج محمد منير">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/6581420023328202612241040144014.jpg"
+                                                     title="عزاء محمد منير "
+                                                     alt="عزاء محمد منير "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    أحزانها تجددت.. أرملة هاني شاكر تحرص على حضور عزاء الكينج محمد منير
+                                                </h3>
+                                                <time class="time" style="color:#000">
+                                                    24/12/2026 10:55 م
+                                                </time>
+                                                <p>
+                                                    حرصت نهلة توفيق &#171;أرملة الفنان هاني شاكر&#187; على حضور عزاء الكينج محمد منير، بمسجد الشرطة بالشيخ زايد، اليوم الخميس. 
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7230947" title="أحمد موسى يشيد بحضور مصطفى مدبولي عزاء محمد منير: تقدير لمسيرة وعطاء المبدع العالمي">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/878237415603202612241038153815.jpg"
+                                                     title="مدبولي وموسى"
+                                                     alt="مدبولي وموسى"
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    أحمد موسى يشيد بحضور مصطفى مدبولي عزاء محمد منير: تقدير لمسيرة وعطاء المبدع العالمي
+                                                </h3>
+                                                <time class="time" style="color:#000">
+                                                    24/12/2026 10:48 م
+                                                </time>
+                                                <p>
+                                                    أشاد الإعلامي أحمد موسى بحرص الدكتور مصطفى مدبولي، رئيس مجلس الوزراء، على تقديم واجب العزاء لأسرة الفنان الراحل محمد منير، مؤكدًا أن حضوره يعكس تقدير الدولة
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7230929" title="حكاية إنسانية.. جمال سليمان يكشف تفاصيل أعماله الفنية المقبلة">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/6581420023328202612241024522452.jpg"
+                                                     title="جمال سليمان "
+                                                     alt="جمال سليمان "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    حكاية إنسانية.. جمال سليمان يكشف تفاصيل أعماله الفنية المقبلة
+                                                </h3>
+                                                <time class="time" style="color:#000">
+                                                    24/12/2026 10:31 م
+                                                </time>
+                                                <p>
+                                                    كشف الفنان جمال سليمان، تفاصيل أعماله الفنية المقبلة، ووجه رسالة لجمهوره بمناسبة العام الجديد.  
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7230930" title="شمس البارودي تستعيد ذكريات طفولتها بصورة نادرة مع والديها وعمها">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/726497641467202612241024372437.jpg"
+                                                     title="شمس البارودي"
+                                                     alt="شمس البارودي"
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    شمس البارودي تستعيد ذكريات طفولتها بصورة نادرة مع والديها وعمها
+                                                </h3>
+                                                <time class="time" style="color:#000">
+                                                    24/12/2026 10:26 م
+                                                </time>
+                                                <p>
+                                                    استعادت الفنانة المعتزلة شمس البارودي ذكريات طفولتها، وشاركت متابعيها صورة نادرة من سنوات عمرها الأولى، ظهرت خلالها برفقة والديها وعمها، في جلسة عائلية بحديقة الأندلس.
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7230909" title="ملك أحمد زاهر تطمئن الجمهور على شريف الليثي: &#171;بقى أحسن الحمد لله&#187;">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/87823741560320261224100025025.jpg"
+                                                     title="ملك زاهر وخطيبها "
+                                                     alt="ملك زاهر وخطيبها "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    ملك أحمد زاهر تطمئن الجمهور على شريف الليثي: &#171;بقى أحسن الحمد لله&#187;
+                                                </h3>
+                                                <time class="time" style="color:#000">
+                                                    24/12/2026 10:25 م
+                                                </time>
+                                                <p>
+                                                    حرصت الفنانة ملك أحمد زاهر على طمأنة جمهورها على خطيبها السيناريست شريف الليثي، بعد تعرضه لوعكة صحية، مؤكدة تحسن حالته  
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7230903" title="مصطفى قمر يطالب أصالة بالاعتذار لمحمد منير: لن نتهاون في حقه">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2024/10/large/1019/2/417.jpg"
+                                                     title="مصطفى قمر "
+                                                     alt="مصطفى قمر "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    مصطفى قمر يطالب أصالة بالاعتذار لمحمد منير: لن نتهاون في حقه
+                                                </h3>
+                                                <time class="time" style="color:#000">
+                                                    24/12/2026 10:16 م
+                                                </time>
+                                                <p>
+                                                    تصدر الفنان مصطفى قمر المشهد في أزمة الفنانة السورية أصالة نصري، بعد الجدل المثار حول مقطع فيديو قديم من برنامج &#171;صولا&#187;، اعتبر عدد من المتابعين أنه يحمل إساءة 
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7230887" title="&#171;بحلم يا صاحبى يكون لنا .. حقيقة صافية في عمرنا&#187;.. حميد الشاعري يستعيد ذكرياته مع محمد منير">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/726497641467202612240944484448.jpg"
+                                                     title="حميد الشاعري و منير"
+                                                     alt="حميد الشاعري و منير"
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    &#171;بحلم يا صاحبى يكون لنا .. حقيقة صافية في عمرنا&#187;.. حميد الشاعري يستعيد ذكرياته مع محمد منير
+                                                </h3>
+                                                <time class="time" style="color:#000">
+                                                    24/12/2026 10:09 م
+                                                </time>
+                                                <p>
+                                                    عبر الفنان حميد الشاعري عن حزنه بسبب وفاة الفنان محمد منير عن طريق استعادة ذكرياتهم معا   و نشر صورة تجمعه مع منير  .
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="item-li">
+                                        <a href="https://www.elbalad.news/7230906" title="محمد رمضان يقدم واجب العزاء فى محمد منير بمسجد الشرطة في الشيخ زايد">
+                                            <div class="img-cont">
+                                                <img class="lazyload"
+                                                     src="/themes/elbalad/assets/images/no.jpg"
+                                                     data-src="https://media.elbalad.news/2026/12/large/8671077347724202612240957565756.jpg"
+                                                     title="محمد رمضان "
+                                                     alt="محمد رمضان "
+                                                     onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                                     width="740"
+                                                     height="416">
+                                            </div>
+                                            <div class="txt-cont">
+                                                <h3>
+                                                    محمد رمضان يقدم واجب العزاء فى محمد منير بمسجد الشرطة في الشيخ زايد
+                                                </h3>
+                                                <time class="time" style="color:#000">
+                                                    24/12/2026 10:04 م
+                                                </time>
+                                                <p>
+                                                    حرص الفنان محمد رمضان على حضور عزاء الفنان الراحل محمد منير، المقام حاليًا بمسجد الشرطة في الشيخ زايد، لتقديم واجب العزاء ومواساة أسرة الكينج في رحيله.
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </div>
+                            </div>
+                        </div>
+
+                        <center>
+                            <nav class="nav-pagination" aria-label="nav-pagination">
+                                <div id="pager" class="pagination">
+
+                                </div>
+                            </nav>
+                        </center>
+                    </div>
+
+
+
+                </div>
+                <div class="col-lg-4 left-col">
+
+                    <div style="margin: auto; text-align: center; width: 336px; height: 280px;">
+                        <div class="adfull m">
+                            <div class="cont">
+                                <div id="div-article-mpu1">
+                                    <script>
+                                        googletag.cmd.push(function () { googletag.display('div-article-mpu1'); });
+                                    </script>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="block">
+                            <div class="title">
+        <h2>ﺗﻔﻀﻴﻼﺕ اﻟﻘﺮاء</h2>
+    </div>
+    <div class="cont">
+            <div class="item-li">
+                <a href="https://www.elbalad.news/7230786" title="3 أيام إجازة متواصلة بقرار حكومي.. مفاجأة للطلاب والموظفين">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2025/10/large/687552845087202510021122282228.jpg"
+                             title="إجازة"
+                             alt="إجازة"
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        <h3>
+                            3 أيام إجازة متواصلة بقرار حكومي.. مفاجأة للطلاب والموظفين
+                        </h3>
+                    </div>
+                </a>
+            </div>
+            <div class="item-li">
+                <a href="https://www.elbalad.news/7230802" title="الأجواء الشتوية تعود بقوة.. الأرصاد تعلن مفاجأة اليوم وتكشف خريطة الأمطار">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2026/11/large/6402101893998202611021126282628.jpg"
+                             title="الأرصاد "
+                             alt="الأرصاد "
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        <h3>
+                            الأجواء الشتوية تعود بقوة.. الأرصاد تعلن مفاجأة اليوم وتكشف خريطة الأمطار
+                        </h3>
+                    </div>
+                </a>
+            </div>
+            <div class="item-li">
+                <a href="https://www.elbalad.news/7231142" title="مفاجأة بـ عيار 21.. أسعار الذهب في مصر اليوم الجمعة 25 ديسمبر">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2026/12/large/6811152715358202612140831143114.jpg"
+                             title="الذهب "
+                             alt="الذهب "
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        <h3>
+                            مفاجأة بـ عيار 21.. أسعار الذهب في مصر اليوم الجمعة 25 ديسمبر
+                        </h3>
+                    </div>
+                </a>
+            </div>
+            <div class="item-li">
+                <a href="https://www.elbalad.news/7230846" title="دعاء آخر جمعة في 2026.. دعوات تجمع لك خيري الدنيا والأخرة">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2024/10/large/919/1/309.jpg"
+                             title="الدعاء"
+                             alt="الدعاء"
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        <h3>
+                            دعاء آخر جمعة في 2026.. دعوات تجمع لك خيري الدنيا والأخرة
+                        </h3>
+                    </div>
+                </a>
+            </div>
+            <div class="item-li">
+                <a href="https://www.elbalad.news/7230815" title="هل تزيد أسعار البنزين أول 2027؟.. توضيح هام من رئيس الوزراء">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2026/10/large/6402101893998202610120938143814.jpg"
+                             title="أسعار البنزين"
+                             alt="أسعار البنزين"
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        <h3>
+                            هل تزيد أسعار البنزين أول 2027؟.. توضيح هام من رئيس الوزراء
+                        </h3>
+                    </div>
+                </a>
+            </div>
+            <div class="item-li">
+                <a href="https://www.elbalad.news/7231079" title="أزمة جديدة داخل الزمالك بسبب تأخر صرف رواتب العمال والموظفين">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2026/12/large/7401315767136202612110147134713.jpg"
+                             title="امير هشام "
+                             alt="امير هشام "
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        <h3>
+                            أزمة جديدة داخل الزمالك بسبب تأخر صرف رواتب العمال والموظفين
+                        </h3>
+                    </div>
+                </a>
+            </div>
+            <div class="item-li">
+                <a href="https://www.elbalad.news/7231254" title="مروان عطية وزوجته يكشفان جنس مولودهما الجديد في حفل مميز">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2026/12/large/77495262966420261225111206126.jpg"
+                             title="مروان عطية وزوجته"
+                             alt="مروان عطية وزوجته"
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        <h3>
+                            مروان عطية وزوجته يكشفان جنس مولودهما الجديد في حفل مميز
+                        </h3>
+                    </div>
+                </a>
+            </div>
+            <div class="item-li">
+                <a href="https://www.elbalad.news/7231181" title="الذهب إلى 3000 دولار؟.. خبير اقتصادي يكشف توقعاته لمسار المعدن الأصفر">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2026/12/large/650765220752202612201252445244.jpg"
+                             title="الذهب "
+                             alt="الذهب "
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        <h3>
+                            الذهب إلى 3000 دولار؟.. خبير اقتصادي يكشف توقعاته لمسار المعدن الأصفر
+                        </h3>
+                    </div>
+                </a>
+            </div>
+            <div class="item-li">
+                <a href="https://www.elbalad.news/7231059" title="الهلال الأحمر يشارك في إنقاذ ضحايا منزل أسيوط.. وفاة شخصين وإصابة 6">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2026/12/large/69495075053120261225020826826.jpg"
+                             title="الهلال الأحمر يشارك في جهود إنقاذ ضحايا انهيار منزل بأسيوط"
+                             alt="الهلال الأحمر يشارك في جهود إنقاذ ضحايا انهيار منزل بأسيوط"
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        <h3>
+                            الهلال الأحمر يشارك في إنقاذ ضحايا منزل أسيوط.. وفاة شخصين وإصابة 6
+                        </h3>
+                    </div>
+                </a>
+            </div>
+            <div class="item-li">
+                <a href="https://www.elbalad.news/7230125" title="لوك جذاب .. هنا الزاهد تخطف الأنظار بظهورها">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2026/11/large/6241674701884202611111058465846.jpg"
+                             title="هنا الزاهد "
+                             alt="هنا الزاهد "
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        <h3>
+                            لوك جذاب .. هنا الزاهد تخطف الأنظار بظهورها
+                        </h3>
+                    </div>
+                </a>
+            </div>
+            <div class="item-li">
+                <a href="https://www.elbalad.news/7230142" title="اللبن أم البابونج.. أيهما أفضل للنوم؟">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2026/11/large/8611870273725202611220911301130.jpg"
+                             title="النوم"
+                             alt="النوم"
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        <h3>
+                            اللبن أم البابونج.. أيهما أفضل للنوم؟
+                        </h3>
+                    </div>
+                </a>
+            </div>
+            <div class="item-li">
+                <a href="https://www.elbalad.news/7231095" title="تصريح سالب 4 يشعل الغضب داخل الزمالك.. ومحمد طارق يوضح موقفه">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2026/12/large/8001041891629202612120155275527.jpg"
+                             title="الزمالك"
+                             alt="الزمالك"
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        <h3>
+                            تصريح سالب 4 يشعل الغضب داخل الزمالك.. ومحمد طارق يوضح موقفه
+                        </h3>
+                    </div>
+                </a>
+            </div>
+    </div>
+
+                    </div>
+
+                    <div style="margin: auto; text-align: center; width: 336px; height: 280px;">
+                        <div class="adfull m">
+                            <div class="cont">
+                                <div id="div-article-mpu2">
+                                    <script>
+                                        googletag.cmd.push(function () { googletag.display('div-article-mpu2'); });
+                                    </script>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="block album-col" ord="id=2069&top=4">
+                            <div class="title">
+        <a href="https://www.elbalad.news/category/2069" title="بالصور">
+            <h2>
+                بالصور
+            </h2>
+        </a>
+    </div>
+    <div class="cont">
+        <div class="row">
+                <div class="col-lg-12 col-sm-6">
+                    <div class="item-album">
+                        <a href="https://www.elbalad.news/7231370" title="قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027.. صور">
+                            <div class="txt-cont">
+                                <h3>
+                                    قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027.. صور
+                                </h3>
+                            </div>
+                            <div class="pic-cont">
+                                <div class="icon-cont">
+                                    <svg class="icon">
+                                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#camera" />
+                                    </svg>
+                                </div>
+                                <div class="img-cont">
+                                    <img class="lazyload"
+                                         src="/themes/elbalad/assets/images/no.jpg"
+                                         data-src="https://media.elbalad.news/2026/12/large/6231252060561202612250128362836.jpg"
+                                         title="قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027"
+                                         alt="قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027"
+                                         onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                         width="740"
+                                         height="416">
+                                </div>
+                                <div class="img-cont">
+                                    <img class="lazyload"
+                                         src="/themes/elbalad/assets/images/no.jpg"
+                                         data-src="https://media.elbalad.news/2026/12/large/6231252060561202612250128362836.jpg"
+                                         title="قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027"
+                                         alt="قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027"
+                                         onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                         width="740"
+                                         height="416">
+                                </div>
+                                <div class="img-cont">
+                                    <img class="lazyload"
+                                         src="/themes/elbalad/assets/images/no.jpg"
+                                         data-src="https://media.elbalad.news/2026/12/large/6231252060561202612250128362836.jpg"
+                                         title="قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027"
+                                         alt="قبول دفعة جديدة من المجندين بالقوات المسلحة مرحلة أبريل 2027"
+                                         onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                         width="740"
+                                         height="416">
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-12 col-sm-6">
+                    <div class="item-album">
+                        <a href="https://www.elbalad.news/7231224" title="القوات البحرية تحبط محاولة تهريب 2 طن مخدرات إلى داخل البلاد عبر البحر الأحمر">
+                            <div class="txt-cont">
+                                <h3>
+                                    القوات البحرية تحبط محاولة تهريب 2 طن مخدرات إلى داخل البلاد عبر البحر الأحمر
+                                </h3>
+                            </div>
+                            <div class="pic-cont">
+                                <div class="icon-cont">
+                                    <svg class="icon">
+                                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#camera" />
+                                    </svg>
+                                </div>
+                                <div class="img-cont">
+                                    <img class="lazyload"
+                                         src="/themes/elbalad/assets/images/no.jpg"
+                                         data-src="https://media.elbalad.news/2026/12/large/6231252060561202612251038573857.jpg"
+                                         title="القوات البحرية تحبط محاولة تهريب كميات من المواد المخدرة إلى داخل البلاد عبر سواحل البحر الأحمر"
+                                         alt="القوات البحرية تحبط محاولة تهريب كميات من المواد المخدرة إلى داخل البلاد عبر سواحل البحر الأحمر"
+                                         onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                         width="740"
+                                         height="416">
+                                </div>
+                                <div class="img-cont">
+                                    <img class="lazyload"
+                                         src="/themes/elbalad/assets/images/no.jpg"
+                                         data-src="https://media.elbalad.news/2026/12/large/6231252060561202612251038573857.jpg"
+                                         title="القوات البحرية تحبط محاولة تهريب كميات من المواد المخدرة إلى داخل البلاد عبر سواحل البحر الأحمر"
+                                         alt="القوات البحرية تحبط محاولة تهريب كميات من المواد المخدرة إلى داخل البلاد عبر سواحل البحر الأحمر"
+                                         onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                         width="740"
+                                         height="416">
+                                </div>
+                                <div class="img-cont">
+                                    <img class="lazyload"
+                                         src="/themes/elbalad/assets/images/no.jpg"
+                                         data-src="https://media.elbalad.news/2026/12/large/6231252060561202612251038573857.jpg"
+                                         title="القوات البحرية تحبط محاولة تهريب كميات من المواد المخدرة إلى داخل البلاد عبر سواحل البحر الأحمر"
+                                         alt="القوات البحرية تحبط محاولة تهريب كميات من المواد المخدرة إلى داخل البلاد عبر سواحل البحر الأحمر"
+                                         onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                         width="740"
+                                         height="416">
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-12 col-sm-6">
+                    <div class="item-album">
+                        <a href="https://www.elbalad.news/7230622" title="لوك جذاب.. نوال الزغبي تخطف الأنظار بظهورها">
+                            <div class="txt-cont">
+                                <h3>
+                                    لوك جذاب.. نوال الزغبي تخطف الأنظار بظهورها
+                                </h3>
+                            </div>
+                            <div class="pic-cont">
+                                <div class="icon-cont">
+                                    <svg class="icon">
+                                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#camera" />
+                                    </svg>
+                                </div>
+                                <div class="img-cont">
+                                    <img class="lazyload"
+                                         src="/themes/elbalad/assets/images/no.jpg"
+                                         data-src="https://media.elbalad.news/2026/8/large/815393872654202608140136513651.jpg"
+                                         title="نوال الزغبي "
+                                         alt="نوال الزغبي "
+                                         onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                         width="740"
+                                         height="416">
+                                </div>
+                                <div class="img-cont">
+                                    <img class="lazyload"
+                                         src="/themes/elbalad/assets/images/no.jpg"
+                                         data-src="https://media.elbalad.news/2026/8/large/815393872654202608140136513651.jpg"
+                                         title="نوال الزغبي "
+                                         alt="نوال الزغبي "
+                                         onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                         width="740"
+                                         height="416">
+                                </div>
+                                <div class="img-cont">
+                                    <img class="lazyload"
+                                         src="/themes/elbalad/assets/images/no.jpg"
+                                         data-src="https://media.elbalad.news/2026/8/large/815393872654202608140136513651.jpg"
+                                         title="نوال الزغبي "
+                                         alt="نوال الزغبي "
+                                         onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                                         width="740"
+                                         height="416">
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+        </div>
+    </div>
+
+                    </div>
+
+                    <div style="margin: auto; text-align: center; width: 336px; height: 280px;">
+                        <div class="adfull m">
+                            <div class="cont">
+                                <div id="div-article-mpu3">
+                                    <script>
+                                        googletag.cmd.push(function () { googletag.display('div-article-mpu3'); });
+                                    </script>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="block col-video  " ord="id=2068&top=4">
+                        
+                    </div>
+
+                    <div class="block articels-col">
+                            <div class="title">
+        <a href="https://www.elbalad.news/category/2066" title="مقالات">
+            <h2>
+                مقالات
+            </h2>
+        </a>
+    </div>
+    <div class="cont">
+            <div class="item-article">
+                <a href="https://www.elbalad.news/7230448" title="هند عصام تكتب: الأميرة إست">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2024/12/large/6021652330290202412210332163216.jpg"
+                             title="الكاتبة الصحفية/ هند عصام"
+                             alt="الكاتبة الصحفية/ هند عصام"
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        
+                        <h3>
+                            هند عصام تكتب: الأميرة إست
+                        </h3>
+                    </div>
+                </a>
+            </div>
+            <div class="item-article">
+                <a href="https://www.elbalad.news/7230436" title="أحمد عاطف آدم يكتب: شرائح الدماغ ووصاية المشاعر">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2026/10/large/6021652330290202610270919251925.jpg"
+                             title="أحمد عاطف آدم"
+                             alt="أحمد عاطف آدم"
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        
+                        <h3>
+                            أحمد عاطف آدم يكتب: شرائح الدماغ ووصاية المشاعر
+                        </h3>
+                    </div>
+                </a>
+            </div>
+            <div class="item-article">
+                <a href="https://www.elbalad.news/7230055" title="د. شيماء الناصر تكتب: خطر التلوث المحبوس.. يدق جرس الإنذار البيئي">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2024/10/large/1075/2/241.jfif"
+                             title="د. شيماء الناصر"
+                             alt="د. شيماء الناصر"
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        
+                        <h3>
+                            د. شيماء الناصر تكتب: خطر التلوث المحبوس.. يدق جرس الإنذار البيئي
+                        </h3>
+                    </div>
+                </a>
+            </div>
+            <div class="item-article">
+                <a href="https://www.elbalad.news/7228450" title="إبراهيم شعبان يكتب: نهاية عصر العولمة وعودة حقوق العمال">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2024/10/large/997/2/800.jpg"
+                             title="إبراهيم شعبان"
+                             alt="إبراهيم شعبان"
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        
+                        <h3>
+                            إبراهيم شعبان يكتب: نهاية عصر العولمة وعودة حقوق العمال
+                        </h3>
+                    </div>
+                </a>
+            </div>
+            <div class="item-article">
+                <a href="https://www.elbalad.news/7228448" title="بلال قنديل يكتب: فخ الانقسام.. عندما نحارب بعضنا البعض وننسى المشكلة">
+                    <div class="img-cont">
+                        <img class="lazyload"
+                             src="/themes/elbalad/assets/images/no.jpg"
+                             data-src="https://media.elbalad.news/2026/5/large/6021652330290202605130722122212.jpg"
+                             title="بلال قنديل"
+                             alt="بلال قنديل"
+                             onerror="this.src='/themes/elbalad/assets/images/no.jpg'"
+                             width="740"
+                             height="416">
+                    </div>
+                    <div class="txt-cont">
+                        
+                        <h3>
+                            بلال قنديل يكتب: فخ الانقسام.. عندما نحارب بعضنا البعض وننسى المشكلة
+                        </h3>
+                    </div>
+                </a>
+            </div>
+    </div>
+    <div class="foot">
+        <a href="https://www.elbalad.news/category/2066" title="مقالات">
+            المزيد
+        </a>
+    </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <footer>
+        <div class="top">
+            <div class="container">
+                <div class="footer-top">
+                    <button class="cd-top" type="button" aria-label="back to top" onclick="scrollToTop()">
+                        <div class="icn-cont">
+                            <svg class="icon">
+                                <use xlink:href="/themes/elbalad/assets/images/icons.svg#back"></use>
+                            </svg>
+                        </div>
+                        لأعلي
+                    </button>
+                </div>
+                <div class="row">
+                    <div class="col-lg-2">
+                        <div class="logo-area">
+                            <a href="/" class="logo" title="صدى البلد">
+                                <img src="/themes/elbalad/assets/images/logo-w.png"
+                                     width="131" height="100"
+                                     loading="lazy"
+                                     title="صدى البلد"
+                                     alt="صدى البلد">
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <div class="fnav">
+                                        <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/0?props=topstory" target="_self" title="اهم الاخبار">
+                اهم الاخبار
+            </a>
+            <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/1" target="_top" title="أخبار البلد">
+                أخبار البلد
+            </a>
+            <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/4" target="_self" title="حوادث">
+                حوادث
+            </a>
+            <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/5" target="_self" title="رياضة">
+                رياضة
+            </a>
+            <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/8" target="_self" title="فن وثقافة">
+                فن وثقافة
+            </a>
+            <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/7" target="_self" title="توك شو">
+                توك شو
+            </a>
+            <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/10" target="_self" title="مرأة ومنوعات">
+                مرأة ومنوعات
+            </a>
+            <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/14" target="_self" title="ديني">
+                ديني
+            </a>
+            <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/9" target="_self" title="أخبار العالم">
+                أخبار العالم
+            </a>
+            <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/4023" target="_self" title="أصل الحكاية">
+                أصل الحكاية
+            </a>
+            <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/4022" target="_self" title="فيديو جراف">
+                فيديو جراف
+            </a>
+            <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/3" target="_self" title="محافظات">
+                محافظات
+            </a>
+            <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/6" target="_self" title="اقتصاد">
+                اقتصاد
+            </a>
+            <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/17" target="_self" title="تكنولوجيا وسيارات">
+                تكنولوجيا وسيارات
+            </a>
+            <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/2" target="_self" title="برلمان">
+                برلمان
+            </a>
+            <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/2065" target="_self" title="تحقيقات وملفات">
+                تحقيقات وملفات
+            </a>
+            <a class="menu-no-sub" aria-current="page" href="https://www.elbalad.news/category/2066" target="_self" title="مقالات">
+                مقالات
+            </a>
+
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3">
+                        <div class="follo">
+                            <div class="social">
+
+                                <a class="fb" href="https://www.facebook.com/ElBaladOfficial" target="_blank" rel="noreferrer noopener nofollow" title="تابع علي فيسبوك">
+                                    <span class="sr-only">facebook</span>
+                                    <svg class="icon">
+                                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#facebook"></use>
+                                    </svg>
+                                </a>
+
+                                <a class="tw" href="https://twitter.com/ElBaladOfficial" target="_blank" rel="noreferrer noopener nofollow" title="تابع علي تويتر">
+                                    <span class="sr-only">twitter</span>
+                                    <svg class="icon">
+                                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#twitter"></use>
+                                    </svg>
+                                </a>
+
+                                <a class="yt" href="https://www.youtube.com/c/ElBaladOfficial" target="_blank" rel="noreferrer noopener nofollow" title="قناة علي يوتيوب">
+                                    <span class="sr-only">youtube</span>
+                                    <svg class="icon">
+                                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#youtube"></use>
+                                    </svg>
+                                </a>
+
+                                <a class="ins" href="https://www.instagram.com/ElBaladOfficial/" target="_blank" rel="noreferrer noopener nofollow" title="تابع علي انستاجرام">
+                                    <span class="sr-only">instagram</span>
+                                    <svg class="icon">
+                                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#instagram-sketched"></use>
+                                    </svg>
+                                </a>
+
+                                <a class="telegram" href="https://t.me/ElbaladNews" target="_blank" rel="noreferrer noopener nofollow" title="تابع علي telegram">
+                                    <span class="sr-only">telegram</span>
+                                    <svg class="icon">
+                                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#telegram"></use>
+                                    </svg>
+                                </a>
+
+                                <a class="rss" href="/rss.aspx" target="_blank" rel="noreferrer noopener nofollow" title="elbalad.news rss feed">
+                                    <span class="sr-only">rss feed</span>
+                                    <svg class="icon">
+                                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#rss"></use>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="btm">
+            <div class="container">
+                <a href="/3835348" title="من نحن">من نحن </a>
+                <a href="/4577614" title="اتصل بنا">اتصل بنا </a>
+                <a href="/5968627" title="سياسة الخصوصية">سياسة الخصوصية </a>
+            </div>
+        </div>
+
+        <div class="copy">
+            <div class="container">
+                <div>
+                        <p style="display: contents;">
+                            جميع الحقوق محفوظة لموقع صدى البلد  2026 ©  |
+                        </p>
+
+                        <img src="/images/enogeek.png" width="90" height="23" alt="enogeek solutions" title="enogeek solutions" loading="lazy" style="margin-top: 10px;">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        footer .btm {
+            padding: 10px;
+            text-align: center;
+            border-top: 1px solid #808080;
+            float: right;
+            width: 100%;
+        }
+
+            footer .btm a {
+                display: inline-block;
+                font-weight: bold;
+                margin: 10px;
+                font-weight: bold;
+                font-size: 16px;
+                color: #fff;
+                padding: 3px 10px;
+            }
+    </style>
+
+    <!-- side-nav-->
+    <div class="menu-nav" data-pushbar-id="menu" data-pushbar-direction="right" style="right: 0;
+    transform: translateZ(0) translateX(100%);">
+
+        <div class="nav-side-menu">
+            <div class="brand">
+                <a href="/" class="logo" title="site nname"><img src="/themes/elbalad/assets/images/logo-w.png" width="101" height="30" alt="صدى البلد" loading="lazy"></a>
+                <button type="button" aria-label="close" class="close" data-pushbar-close>
+                    <svg class="icon">
+                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#add"></use>
+                    </svg>
+                </button>
+            </div>
+            <div class="menu-list">
+                    <ul class="nav flex-column">
+                    <li class="nav-item 1">
+                        <a class="nav-link active" aria-current="page" href="https://www.elbalad.news/" target="_self" title="الرئيسية">
+                            الرئيسية
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/0?props=topstory" target="_self" title="اهم الاخبار">اهم الاخبار</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/1" target="_top" title="أخبار البلد">أخبار البلد</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/4" target="_self" title="حوادث">حوادث</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/5" target="_self" title="رياضة">رياضة</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/8" target="_self" title="فن وثقافة">فن وثقافة</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/7" target="_self" title="توك شو">توك شو</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/10" target="_self" title="مرأة ومنوعات">مرأة ومنوعات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/14" target="_self" title="ديني">ديني</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/9" target="_self" title="أخبار العالم">أخبار العالم</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/4023" target="_self" title="أصل الحكاية">أصل الحكاية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/4022" target="_self" title="فيديو جراف">فيديو جراف</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/3" target="_self" title="محافظات">محافظات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/6" target="_self" title="اقتصاد">اقتصاد</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/17" target="_self" title="تكنولوجيا وسيارات">تكنولوجيا وسيارات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/2" target="_self" title="برلمان">برلمان</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/2065" target="_self" title="تحقيقات وملفات">تحقيقات وملفات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.elbalad.news/category/2066" target="_self" title="مقالات">مقالات</a>
+                    </li>
+    </ul>
+
+            </div>
+
+            <div class="social">
+                <a class="fb" href="https://www.facebook.com/ElBaladOfficial" target="_blank" rel="noreferrer noopener nofollow" title="تابع علي فيسبوك">
+                    <span class="sr-only">facebook</span>
+                    <svg class="icon">
+                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#facebook"></use>
+                    </svg>
+                </a>
+                <a class="tw" href="https://twitter.com/ElBaladOfficial" target="_blank" rel="noreferrer noopener nofollow" title="تابع علي تويتر">
+                    <span class="sr-only">twitter</span>
+                    <svg class="icon">
+                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#twitter"></use>
+                    </svg>
+                </a>
+                <a class="yt" href="https://www.youtube.com/c/ElBaladOfficial" target="_blank" rel="noreferrer noopener nofollow" title="قناة علي يوتيوب">
+                    <span class="sr-only">youtube</span>
+                    <svg class="icon">
+                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#youtube"></use>
+                    </svg>
+                </a>
+                <a class="ins" href="https://www.instagram.com/ElBaladOfficial/" target="_blank" rel="noreferrer noopener nofollow" title="تابع علي انستاجرام">
+                    <span class="sr-only">instagram</span>
+                    <svg class="icon">
+                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#instagram-sketched"></use>
+                    </svg>
+                </a>
+                <a class="telegram" href="https://t.me/ElbaladNews" target="_blank" rel="noreferrer noopener nofollow" title="تابع علي telegram">
+                    <span class="sr-only">telegram</span>
+                    <svg class="icon">
+                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#telegram"></use>
+                    </svg>
+                </a>
+                <a class="rss" href="/rss.aspx" target="_blank" rel="noreferrer noopener nofollow" title="elbalad.news rss feed">
+                    <span class="sr-only">rss feed</span>
+                    <svg class="icon">
+                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#rss"></use>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div id="search-box">
+        <button type="button" class="close" onclick="closeSearch()">×</button>
+        <form id="search-form" action="/search/term">
+            <label for="search"></label>
+            <input type="search" id="search-input" name="w" value="" placeholder="إكتب كلمة البحث هنا" />
+            <div class="btns">
+                <button type="submit" class="btn btn-primary" aria-label="search">
+                    <svg class="icon">
+                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#magnifying-glass"></use>
+                    </svg>  بحث
+                </button>
+                <button type="button" class="btn btn-primary" onclick="closeSearch()"> إلغاء</button>
+            </div>
+        </form>
+    </div>
+
+    <script type="text/javascript">
+
+        function openSearch() {
+            var search = document.getElementById("search-box");
+            search.classList.add('open');
+            document.getElementById("search-input").focus();
+        }
+
+        function closeSearch() {
+            var search = document.getElementById("search-box");
+            var form = document.getElementById("search-input");
+            search.classList.remove('open');
+            form.reset();
+        }
+    </script>
+
+    <style>
+        #search-box .btns button:last-child {
+            background: transparent !important;
+            color: #fff;
+            border: 1px solid #c12b25;
+        }
+
+            #search-box .btns button:last-child:hover {
+                background: #c12b25 !important;
+            }
+
+
+        #search-box .btns button:first-child {
+            background: #056fab !important;
+        }
+
+        #search-box .btns button {
+            border-radius: 5px;
+            fill: #fff;
+            margin: 10px;
+            padding: 4px 20px;
+        }
+
+        #search-box .btns {
+            position: absolute;
+            top: 30vh;
+            left: 0;
+            margin-top: 10px;
+            width: 100%;
+            text-align: center;
+        }
+
+        #search-box input[type=search] {
+            position: absolute;
+            top: 30vh;
+            width: 100%;
+            color: #fff;
+            border-radius: 0 !important;
+            background: transparent;
+            font-size: 60px;
+            font-weight: 300;
+            text-align: center;
+            border: 0;
+            margin: 0 auto;
+            margin-top: -51px;
+            padding-left: 30px;
+            padding-right: 30px;
+            outline: none;
+        }
+
+        #search-box .close {
+            position: fixed;
+            top: 15px;
+            right: 15px;
+            color: #fff;
+            background-color: #c12b25;
+            opacity: 1;
+            font-size: 27px;
+            border-radius: 50%;
+            width: 42px;
+            height: 42px;
+            line-height: 23px;
+            padding: 0;
+        }
+
+        #search-box {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,.7);
+            transition: all .5s ease-in-out;
+            transform: translate(0px,-100%) scale(0,0);
+            opacity: 0;
+        }
+
+            #search-box.open {
+                transform: translate(0px,0px) scale(1,1);
+                opacity: 1;
+                z-index: 93333;
+            }
+
+        @media(max-width: 768px) {
+            #search-box input[type=search] {
+                font-size: 30px;
+            }
+
+            #search-box .btns button:first-child {
+                width: 60%;
+            }
+
+            #search-box .btns button:last-child {
+                width: 20%;
+            }
+        }
+    </style>
+
+    <div id="searchBx" data-pushbar-id="search" data-pushbar-direction="bottom" class="search-box">
+        <div class="container ">
+            <button class="close" data-pushbar-close aria-label="close search">
+                <svg class="icon">
+                    <use xlink:href="/themes/elbalad/assets/images/icons.svg#back" />
+                </svg>
+            </button>
+
+            <div class="row justify-content-center ">
+                <div class="col-12 col-md-10 col-lg-8 ">
+                    <form action="/search/term">
+                        <div class="card-body row no-gutters align-items-center ">
+                            <div class=" title ">
+                                <label for="w"> البحث</label>
+                            </div>
+                            <!--end of col-->
+                            <div class="col-12 ">
+
+                                <input class="form-control form-control-lg" id="search" name="w" type="search" maxlength="64" minlength="3" style="height:64px !important; line-height:64px !important" autofocus required>
+                            </div>
+                            <!--end of col-->
+                            <div class=" btm ">
+                                <button class="btn btn-lg btn-primary " type="submit" aria-label="search">
+                                    <svg class="icon ">
+                                        <use xlink:href="/themes/elbalad/assets/images/icons.svg#magnifying-glass" />
+                                    </svg> بحث
+                                </button>
+                                <button class="btn btn-lg btn-secondary " type="button" aria-label="close"
+                                        data-pushbar-close>
+                                    إلغاء
+                                </button>
+                            </div>
+                            <!--end of col-->
+                        </div>
+                    </form>
+                </div>
+                <!--end of col-->
+            </div>
+
+        </div>
+    </div>
+
+
+    <script>
+        window.mobileCheck = function () {
+            let check = false;
+            (function (a) { if (/(android|bb\d+|meego).+mobile|avantgo|bada\/|blackberry|blazer|compal|elaine|fennec|hiptop|iemobile|ip(hone|od)|iris|kindle|lge |maemo|midp|mmp|mobile.+firefox|netfront|opera m(ob|in)i|palm( os)?|phone|p(ixi|re)\/|plucker|pocket|psp|series(4|6)0|symbian|treo|up\.(browser|link)|vodafone|wap|windows ce|xda|xiino/i.test(a) || /1207|6310|6590|3gso|4thp|50[1-6]i|770s|802s|a wa|abac|ac(er|oo|s\-)|ai(ko|rn)|al(av|ca|co)|amoi|an(ex|ny|yw)|aptu|ar(ch|go)|as(te|us)|attw|au(di|\-m|r |s )|avan|be(ck|ll|nq)|bi(lb|rd)|bl(ac|az)|br(e|v)w|bumb|bw\-(n|u)|c55\/|capi|ccwa|cdm\-|cell|chtm|cldc|cmd\-|co(mp|nd)|craw|da(it|ll|ng)|dbte|dc\-s|devi|dica|dmob|do(c|p)o|ds(12|\-d)|el(49|ai)|em(l2|ul)|er(ic|k0)|esl8|ez([4-7]0|os|wa|ze)|fetc|fly(\-|_)|g1 u|g560|gene|gf\-5|g\-mo|go(\.w|od)|gr(ad|un)|haie|hcit|hd\-(m|p|t)|hei\-|hi(pt|ta)|hp( i|ip)|hs\-c|ht(c(\-| |_|a|g|p|s|t)|tp)|hu(aw|tc)|i\-(20|go|ma)|i230|iac( |\-|\/)|ibro|idea|ig01|ikom|im1k|inno|ipaq|iris|ja(t|v)a|jbro|jemu|jigs|kddi|keji|kgt( |\/)|klon|kpt |kwc\-|kyo(c|k)|le(no|xi)|lg( g|\/(k|l|u)|50|54|\-[a-w])|libw|lynx|m1\-w|m3ga|m50\/|ma(te|ui|xo)|mc(01|21|ca)|m\-cr|me(rc|ri)|mi(o8|oa|ts)|mmef|mo(01|02|bi|de|do|t(\-| |o|v)|zz)|mt(50|p1|v )|mwbp|mywa|n10[0-2]|n20[2-3]|n30(0|2)|n50(0|2|5)|n7(0(0|1)|10)|ne((c|m)\-|on|tf|wf|wg|wt)|nok(6|i)|nzph|o2im|op(ti|wv)|oran|owg1|p800|pan(a|d|t)|pdxg|pg(13|\-([1-8]|c))|phil|pire|pl(ay|uc)|pn\-2|po(ck|rt|se)|prox|psio|pt\-g|qa\-a|qc(07|12|21|32|60|\-[2-7]|i\-)|qtek|r380|r600|raks|rim9|ro(ve|zo)|s55\/|sa(ge|ma|mm|ms|ny|va)|sc(01|h\-|oo|p\-)|sdk\/|se(c(\-|0|1)|47|mc|nd|ri)|sgh\-|shar|sie(\-|m)|sk\-0|sl(45|id)|sm(al|ar|b3|it|t5)|so(ft|ny)|sp(01|h\-|v\-|v )|sy(01|mb)|t2(18|50)|t6(00|10|18)|ta(gt|lk)|tcl\-|tdg\-|tel(i|m)|tim\-|t\-mo|to(pl|sh)|ts(70|m\-|m3|m5)|tx\-9|up(\.b|g1|si)|utst|v400|v750|veri|vi(rg|te)|vk(40|5[0-3]|\-v)|vm40|voda|vulc|vx(52|53|60|61|70|80|81|83|85|98)|w3c(\-| )|webc|whit|wi(g |nc|nw)|wmlb|wonu|x700|yas\-|your|zeto|zte\-/i.test(a.substr(0, 4))) check = true; })(navigator.userAgent || navigator.vendor || window.opera);
+            return check;
+        };
+    </script>
+
+    <style>
+        .StickAdMB {
+            right: 0;
+            left: 0;
+            text-align: left;
+        }
+
+        .stickbtm .adfull {
+            float: none !important;
+            margin: 0 !important;
+            text-align: left !important;
+        }
+    </style>
+
+    <div class="stickbtm">
+
+    </div>
+
+    <script>(function () { function c() { var b = a.contentDocument || a.contentWindow.document; if (b) { var d = b.createElement('script'); d.innerHTML = "window.__CF$cv$params={r:'8d83abda58f96f62',t:'MTcyOTg3NDY2Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);"; b.getElementsByTagName('head')[0].appendChild(d) } } if (document.body) { var a = document.createElement('iframe'); a.height = 1; a.width = 1; a.style.position = 'absolute'; a.style.top = 0; a.style.left = 0; a.style.border = 'none'; a.style.visibility = 'hidden'; document.body.appendChild(a); if ('loading' !== document.readyState) c(); else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c); else { var e = document.onreadystatechange || function () { }; document.onreadystatechange = function (b) { e(b); 'loading' !== document.readyState && (document.onreadystatechange = e, c()) } } } })();</script>
+
+
+    <link rel="preload" href="/Scripts/core-min3.js" as="script">
+    <script type="text/javascript" src="/Scripts/core-min3.js" async></script>
+
+    <link rel="preload" href="/Scripts/swiper-bundle-min.js" as="script">
+    <script type="text/javascript" src="/Scripts/swiper-bundle-min.js"></script>
+
+    <link rel="preload" href="/Scripts/lazysizes.min.js" as="script">
+    <script type="text/javascript" src="/Scripts/lazysizes.min.js" async></script>
+
+    <script rel="preload">
+        let swiperMarquee = new Swiper('.swiper-mrq', {
+            spaceBetween: 0,
+            centeredSlides: false,
+            speed: 4000,
+            autoplay: {
+                delay: 1,
+                reverseDirection: true
+            },
+            loop: true,
+            slidesPerView: 'auto',
+            allowTouchMove: false,
+            disableOnInteraction: true
+        });
+    </script>
+
+    
+    
+        <script type="text/javascript">
+            document.addEventListener('DOMContentLoaded', function () {
+                var tnswiper = new Swiper('.tn-swiper', {
+                    slidesPerView: 3,
+                    spaceBetween: 10,
+                    loop: true,
+                    loopFillGroupWithBlank: true,
+                    // init: false,
+                    pagination: {
+                        el: '.swiper-pagination',
+                        clickable: true,
+                    },
+                    autoplay: {
+                        delay: 6500,
+                        disableOnInteraction: false,
+                    },
+                    navigation: {
+                        nextEl: '.tn-nxt',
+                        prevEl: '.tn-prv',
+                    },
+                    breakpoints: {
+                        440: {
+                            slidesPerView: 3,
+                            spaceBetween: 10,
+                        },
+                        640: {
+                            slidesPerView: 4,
+                            spaceBetween: 10,
+                        },
+                        768: {
+                            slidesPerView: 6,
+                            spaceBetween: 20,
+                        },
+                        1024: {
+                            slidesPerView: 7,
+                            spaceBetween: 20,
+                        },
+                    }
+                });
+            });
+        </script>
+        <script>
+            var pagerSelector = '#pager';
+            var pageCount =  30 ;
+            var countInPage =30 ;
+            var pageNum = 1;
+            var hrefTextPrefix = '/category/8?page=';
+            var prevText = '<svg class="icon"><use xlink:href="/themes/elbalad/assets/images/icons.svg#next"></use></svg>';
+            var nextText = '<svg class="icon"><use xlink:href="/themes/elbalad/assets/images/icons.svg#back"></use></svg>';
+        </script>
+        <script src="/Scripts/jquery-v3.4.1.min.js"></script>
+        <script src="/Scripts/jquery.simplePagination.min.js"></script>
+        <script src="/Scripts/Pagination.min.js"></script>
+    
+	
+	    <script id="_vidverto-54c88bf7b867ed1c6756495b5be9449f">!function(v,t,o){var a=t.createElement("script");a.src="https://ad.vidverto.io/vidverto/js/aries/v1/invocation.js",a.setAttribute("fetchpriority","high");var r=v.top;r.document.head.appendChild(a),v.self!==v.top&&(v.frameElement.style.cssText="width:0px!important;height:0px!important;"),r.aries=r.aries||{},r.aries.v1=r.aries.v1||{commands:[]};var c=r.aries.v1;c.commands.push((function(){var d=document.getElementById("_vidverto-54c88bf7b867ed1c6756495b5be9449f");d.setAttribute("id",(d.getAttribute("id")+(new Date()).getTime()));var t=v.frameElement||d;c.mount("20726",t,{width:300,height:600})}))}(window,document);</script>
+		<script id="_vidverto-15967c4b22bca0fc0745464356781cf1">!function(v,t,o){var a=t.createElement("script");a.src="https://ad.vidverto.io/vidverto/js/aries/v1/invocation.js",a.setAttribute("fetchpriority","high");var r=v.top;r.document.head.appendChild(a),v.self!==v.top&&(v.frameElement.style.cssText="width:0px!important;height:0px!important;"),r.aries=r.aries||{},r.aries.v1=r.aries.v1||{commands:[]};var c=r.aries.v1;c.commands.push((function(){var d=document.getElementById("_vidverto-15967c4b22bca0fc0745464356781cf1");d.setAttribute("id",(d.getAttribute("id")+(new Date()).getTime()));var t=v.frameElement||d;c.mount("20724",t,{width:720,height:405})}))}(window,document);</script>
+</body>
+</html>
